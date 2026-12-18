@@ -91,9 +91,9 @@
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#23](https://github.com/Smithed-MC/smithed-python/pull/23) in [Smithed-MC/smithed-python](https://github.com/Smithed-MC/smithed-python)
-2. 🚀 Published release [v0.2.0](https://github.com/realKeehan/sealform/releases/tag/v0.2.0) in [realKeehan/sealform](https://github.com/realKeehan/sealform)
-3. 🎉 Merged PR [#16](https://github.com/realKeehan/sealform/pull/16) in [realKeehan/sealform](https://github.com/realKeehan/sealform)
+1. 🗣 Commented on [#28](https://github.com/realKeehan/PolyForge/pull/28#issuecomment-7834199806) in [realKeehan/PolyForge](https://github.com/realKeehan/PolyForge)
+2. 💪 Opened PR [#23](https://github.com/Smithed-MC/smithed-python/pull/23) in [Smithed-MC/smithed-python](https://github.com/Smithed-MC/smithed-python)
+3. 🚀 Published release [v0.2.0](https://github.com/realKeehan/sealform/releases/tag/v0.2.0) in [realKeehan/sealform](https://github.com/realKeehan/sealform)
 <!--END_SECTION:activity-->
 
 ---
