@@ -180,14 +180,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="441.30582262769957" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="441.30582262769957" y="0" width="4.376668538150882" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="445.6824911658505" y="0" width="3.5193678929607746" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="449.2018590588112" y="0" width="3.201797828037106" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="452.40365688684835" y="0" width="2.787986053898412" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.19164294074676" y="0" width="1.9517390474516967" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="457.1433819881985" y="0" width="1.4609688240119045" height="8" fill="#ff5a03"/>
-                    <rect mask="url(#languages-bar)" x="458.6043508122103" y="0" width="1.3956491877896726" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="441.13924200768514" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="441.13924200768514" y="0" width="4.375016468041448" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="445.5142584757266" y="0" width="3.5180394298959157" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="449.03229790562256" y="0" width="3.2005892388003283" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="452.23288714442293" y="0" width="2.960570816790638" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.19345796121354" y="0" width="1.951002320483775" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="457.1444602816973" y="0" width="1.4604173490934989" height="8" fill="#ff5a03"/>
+                    <rect mask="url(#languages-bar)" x="458.60487763079084" y="0" width="1.3951223692092147" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -199,7 +199,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>95.94%</div>
+                                <div>95.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -210,7 +210,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>0.77%</div>
+                                <div>0.76%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -221,7 +221,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>0.61%</div>
+                                <div>0.64%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2313,7 +2313,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 23 Dec 2026, 13:23:01 (timezone Etc/UTC) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 23 Dec 2026, 22:42:06 (timezone Etc/UTC) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
